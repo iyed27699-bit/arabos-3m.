@@ -1,0 +1,6 @@
+{
+  "name": "Arabos 3M — عربوس 3م",
+  "description": "تطبيق تفاعلي لتعلم اللغة العربية وقواعدها لتلاميذ السنة الثالثة متوسط (الجيل الثاني) بأسلوب ممتع مع الأصوات الواقعية وكتابي التفاعلي والملخصات والفروض.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
